@@ -1,0 +1,257 @@
+/* --------------------------------------------------------------------------
+   Motion primitives — intentionally light on paint and transform-only.
+   -------------------------------------------------------------------------- */
+
+@keyframes eq-bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.eq-bar {
+  animation: eq-bounce 1.5s ease-in-out infinite;
+  transform-origin: bottom;
+  height: 1rem;
+}
+
+.eq-bar--1 {
+  animation-delay: 0s;
+  height: 1rem;
+}
+
+.eq-bar--2 {
+  animation-delay: 0.12s;
+  height: 0.875rem;
+}
+
+.eq-bar--3 {
+  animation-delay: 0.24s;
+  height: 0.75rem;
+}
+
+/* -------------------------------------------------------------------------- */
+
+@keyframes spin-slow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes hero-drift {
+  0% {
+    transform: translate3d(-8%, -4%, 0) scale(1);
+    opacity: 0.5;
+  }
+  50% {
+    opacity: 0.82;
+  }
+  100% {
+    transform: translate3d(10%, 6%, 0) scale(1.18);
+    opacity: 0.58;
+  }
+}
+
+@keyframes scroll-dot {
+  0% {
+    transform: translateY(0);
+    opacity: 0;
+  }
+  18% {
+    opacity: 1;
+  }
+  78% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(2.25rem);
+    opacity: 0;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translate3d(0, 0, 0);
+  }
+  to {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes arrow-nudge {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  50% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes soft-pulse {
+  0%,
+  100% {
+    opacity: 0.35;
+  }
+  50% {
+    opacity: 0.85;
+  }
+}
+
+@keyframes line-breathe {
+  0%,
+  100% {
+    transform: scaleX(0.35);
+    transform-origin: left center;
+  }
+  50% {
+    transform: scaleX(1);
+    transform-origin: left center;
+  }
+}
+
+.animate-spin-slow {
+  animation: spin-slow 24s linear infinite;
+}
+
+.hero-light {
+  background: radial-gradient(
+    ellipse at center,
+    rgba(214, 181, 109, 0.32) 0%,
+    rgba(214, 181, 109, 0.11) 32%,
+    rgba(214, 181, 109, 0) 68%
+  );
+  filter: blur(18px);
+  animation: hero-drift 16s ease-in-out infinite alternate;
+  will-change: transform, opacity;
+}
+
+.scroll-dot {
+  animation: scroll-dot 2.1s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marquee 38s linear infinite;
+  will-change: transform;
+}
+
+.marquee-track--slow {
+  animation-duration: 52s;
+}
+
+.arrow-nudge {
+  animation: arrow-nudge 1.9s ease-in-out infinite;
+}
+
+.soft-pulse {
+  animation: soft-pulse 3.2s ease-in-out infinite;
+}
+
+.line-breathe {
+  animation: line-breathe 3.4s ease-in-out infinite;
+}
+
+.vertical-rl {
+  writing-mode: vertical-rl;
+}
+
+@keyframes cta-ping {
+  0% {
+    transform: scale(1);
+    opacity: 0.5;
+  }
+  70% {
+    transform: scale(1.07, 1.35);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.07, 1.35);
+    opacity: 0;
+  }
+}
+
+@keyframes cta-shimmer {
+  0% {
+    transform: translateX(-170%) skewX(-20deg);
+  }
+  55%,
+  100% {
+    transform: translateX(280%) skewX(-20deg);
+  }
+}
+
+.cta-ping {
+  animation: cta-ping 2.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+}
+
+.cta-shimmer::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  width: 38%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+  transform: translateX(-170%) skewX(-20deg);
+  animation: cta-shimmer 3.8s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.chat-wallpaper {
+  background-color: #0b0b0b;
+  background-image:
+    radial-gradient(rgba(245, 243, 238, 0.055) 1px, transparent 1.5px),
+    radial-gradient(ellipse at top right, rgba(214, 181, 109, 0.09), transparent 62%);
+  background-size:
+    16px 16px,
+    100% 100%;
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Accessible reduced-motion fallback: content is always visible without motion. */
+@media (prefers-reduced-motion: reduce) {
+  html:focus-within {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+
+  .hero-light {
+    animation: none;
+    transform: translate3d(0, 0, 0);
+    opacity: 0.55;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+
+  .eq-bar {
+    animation: none;
+    transform: none;
+    height: auto;
+  }
+}

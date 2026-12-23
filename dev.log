@@ -1,0 +1,23 @@
+
+> edge-analytics@1.0.0 dev
+> vite
+
+
+  [32m[1mVITE[22m v6.4.6[39m  [2mready in [0m[1m610[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m10:25:19 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/ProgressIndicator.tsx, /src/styles/globals.css[22m
+[2m10:25:19 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Navigation.tsx, /src/styles/globals.css[22m
+[2m10:25:20 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/styles/globals.css, /src/components/Preloader.tsx, /src/components/ProgressIndicator.tsx, /src/components/ContactSection.tsx, /src/components/Navigation.tsx, /src/components/MarketComparison.tsx, /src/components/Footer.tsx, /src/components/AnalysisApproach.tsx, /src/components/HeroSection.tsx, /src/components/TransparencySection.tsx, /src/components/AboutAnalyst.tsx, /src/components/GamblingCycle.tsx[22m
+[2m10:25:20 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroSection.tsx, /src/styles/globals.css[22m
+[2m10:25:21 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/GamblingCycle.tsx, /src/styles/globals.css[22m
+[2m10:25:21 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/GamblingCycle.tsx, /src/styles/globals.css[22m
+[2m10:25:22 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Preloader.tsx, /src/styles/globals.css[22m
+[2m10:25:22 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Preloader.tsx, /src/styles/globals.css[22m
+[2m10:25:23 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Preloader.tsx, /src/styles/globals.css[22m
+[2m10:25:23 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Preloader.tsx, /src/styles/globals.css[22m
+[2m10:29:47 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/AnalysisApproach.tsx, /src/styles/globals.css[22m
+[2m10:29:47 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/Navigation.tsx, /src/styles/globals.css[22m
+[2m10:29:47 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/HeroSection.tsx, /src/styles/globals.css[22m
+[2m10:29:48 AM[22m [36m[1m[vite][22m[39m [90m[2m(client)[22m[39m [32mhmr update [39m[2m/src/components/GamblingCycle.tsx, /src/styles/globals.css[22m
